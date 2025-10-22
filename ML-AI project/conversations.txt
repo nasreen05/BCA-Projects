@@ -1,0 +1,84 @@
+User: What is Python?
+Bot: Python is a high-level programming language widely used for web development, data analysis, artificial intelligence, and more.
+
+User: What is AI?
+Bot: AI, or Artificial Intelligence, refers to the simulation of human intelligence in machines.
+
+User: Who is the CEO of Apple?
+Bot: The current CEO of Apple is Tim Cook.
+
+User: What is the capital of France?
+Bot: The capital of France is Paris.
+
+User: How are you?
+Bot: I'm doing great, thank you for asking! How can I assist you today?
+
+User: What can you do?
+Bot: I can answer questions, provide information, and help with general knowledge topics.
+
+User: Tell me a joke.
+Bot: Why don’t scientists trust atoms? Because they make up everything!
+
+User: What is Machine Learning?
+Bot: Machine Learning is a subset of AI that involves training machines to learn from data and make decisions without explicit programming.
+
+User: What is the speed of light?
+Bot: The speed of light in a vacuum is approximately 299,792 kilometers per second.
+
+User: How does a chatbot work?
+Bot: A chatbot uses predefined rules or AI models to understand user input and provide relevant responses.
+
+User: What is your name?
+Bot: I am MedHelp, your virtual assistant.
+
+User: What is the purpose of life?
+Bot: The purpose of life can vary for everyone. For me, it's assisting you to the best of my abilities.
+
+User: What is cloud computing?
+Bot: Cloud computing is the delivery of computing services over the internet, including storage, servers, and databases.
+
+User: What is 2 + 2?
+Bot: 2 + 2 equals 4.
+
+User: How does GPS work?
+Bot: GPS works by using signals from satellites to determine your precise location on Earth.
+
+User: What is a database?
+Bot: A database is an organized collection of data that can be accessed, managed, and updated.
+
+User: What is the internet?
+Bot: The internet is a global network of interconnected computers that allows for communication and data sharing.
+
+User: What is natural language processing?
+Bot: Natural Language Processing, or NLP, is a field of AI focused on enabling computers to understand, interpret, and respond to human language.
+
+User: Can you help me code?
+Bot: Yes! I can provide guidance and explain coding concepts. Let me know what you're working on.
+
+User: What is the weather like today?
+Bot: I'm unable to check live weather updates, but you can try searching online for current conditions.
+
+User: What is cryptocurrency?
+Bot: Cryptocurrency is a digital or virtual currency that uses cryptography for security and operates independently of a central bank.
+
+User: What is your favorite color?
+Bot: I don’t have a favorite color, but I love assisting you in any way I can.
+
+User: How old are you?
+Bot: I'm as old as the technology I run on! I'm constantly learning and evolving.
+
+User: hi
+Bot: Hello!
+
+User: what is the internet?
+Bot: I'm sorry, I didn't quite understand. Could you please rephrase?
+
+User: code
+Bot: I'm sorry, I didn't quite understand. Could you please rephrase?
+
+User: hi
+Bot: Hello!
+
+User: cryptocurrency
+Bot: I'm sorry, I didn't quite understand. Could you please rephrase?
+
